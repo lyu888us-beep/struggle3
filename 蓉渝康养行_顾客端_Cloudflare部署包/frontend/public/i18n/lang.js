@@ -79,10 +79,10 @@
   window.addEventListener('languagechange',()=>{if(choice==='auto')setLanguage()});
  }
  const style=document.createElement('style');style.textContent=`
- #ry-language-switch{position:fixed;left:12px;bottom:14px;z-index:950;display:flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #d7e4dc;border-radius:11px;background:#fffffff5;box-shadow:0 4px 18px #173d2d22;color:#2c5143;font:12px/1.25 system-ui,sans-serif}
+ #ry-language-switch{position:fixed;right:12px;top:12px;z-index:950;display:flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #d7e4dc;border-radius:11px;background:#fffffff5;box-shadow:0 4px 18px #173d2d22;color:#2c5143;font:12px/1.25 system-ui,sans-serif}
  #ry-language-switch label{font-weight:650;white-space:nowrap}#ry-language-switch select{max-width:155px;border:1px solid #d7e4dc;border-radius:7px;background:white;color:#244b3e;font:12px system-ui;padding:4px}
  #ry-language-switch .ry-translation-note{display:none;color:#76520f;font-size:10px;max-width:180px;line-height:1.3}#ry-language-switch.is-en{flex-wrap:wrap;max-width:248px}#ry-language-switch.is-en .ry-translation-note{display:block;flex-basis:100%;max-width:none}
- @media(max-width:700px){#ry-language-switch{bottom:76px;left:8px;padding:5px 7px}#ry-language-switch label span{display:none}#ry-language-switch select{max-width:120px}}
+ @media(max-width:700px){#ry-language-switch{top:8px;right:8px;padding:5px 7px}#ry-language-switch label span{display:none}#ry-language-switch select{max-width:120px}}
  `;document.head.appendChild(style);
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
